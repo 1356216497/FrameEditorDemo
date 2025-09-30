@@ -1,0 +1,23 @@
+{
+  "name": "native_codec",
+  "version": "1.0.0",
+  "description": "帧享剪辑 - 原生编解码模块",
+  "main": "index.js",
+  "scripts": {
+    "build": "hvigor build"
+  },
+  "dependencies": {
+    "@ohos/napi": "^1.0.0"
+  },
+  "devDependencies": {
+    "@ohos/hvigor": "^4.0.0",
+    "@ohos/hvigor-ohos-plugin": "^4.0.0"
+  },
+  "harmonyos": {
+    "component": {
+      "name": "native_codec",
+      "type": "shared_library",
+      "deviceType": ["phone", "tablet"]
+    }
+  }
+}

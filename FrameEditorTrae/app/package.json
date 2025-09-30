@@ -1,0 +1,69 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "帧享剪辑应用主模块",
+  "main": "src/main/ets/EntryAbility.ts",
+  "scripts": {
+    "build": "hvigor build",
+    "clean": "hvigor clean",
+    "test": "hvigor test"
+  },
+  "dependencies": {
+    "@ohos/aafwk-base": "latest",
+    "@ohos/application": "latest",
+    "@ohos/ability-base": "latest",
+    "@ohos/window": "latest",
+    "@ohos/ui": "latest",
+    "@ohos/arkui": "latest",
+    "@ohos/mediaplayer": "latest",
+    "@ohos/fileio": "latest",
+    "@ohos/storage": "latest",
+    "@ohos/image": "latest",
+    "@ohos/secure-element": "latest",
+    "@ohos/promptAction": "latest",
+    "@ohos/router": "latest",
+    "@ohos/napi": "latest",
+    "@ohos/taskpool": "latest",
+    "@ohos/commonlog": "latest",
+    "feature_editing": "file:../feature/editing",
+    "feature_media": "file:../feature/media",
+    "feature_export": "file:../feature/export"
+  },
+  "devDependencies": {
+    "@ohos/hvigor": "latest",
+    "@ohos/hvigor-ohos-plugin": "latest",
+    "@types/node": "latest"
+  },
+  "ohos": {
+    "bundleName": "com.zhenxiang.editor",
+    "packageName": "com.zhenxiang.editor",
+    "vendor": "zhenxiang",
+    "version": {
+      "code": 1000000,
+      "name": "1.0.0"
+    },
+    "apiVersion": {
+      "compatible": 9,
+      "target": 9
+    },
+    "icon": "$media:app_icon",
+    "label": "帧享剪辑",
+    "minAPIVersion": 9,
+    "deviceType": [
+      "phone",
+      "tablet"
+    ],
+    "distro": {
+      "deliveryWithInstall": true,
+      "moduleName": "app",
+      "moduleType": "entry"
+    }
+  },
+  "buildOption": {
+    "arkOptions": {
+      "runtimeOnly": {
+        "enabled": true
+      }
+    }
+  }
+}

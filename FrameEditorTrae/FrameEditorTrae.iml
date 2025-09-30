@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="FacetManager">
+    <facet type="harmonyos" name="OpenHarmony">
+      <configuration>
+        <option name="sdkPath" value="$USER_HOME$/AppData/Local/Huawei/Sdk/OpenHarmony/4.0.10.8" />
+        <option name="compileSdkVersion" value="10" />
+        <option name="compatibleSdkVersion" value="9" />
+        <option name="ndkPath" value="$USER_HOME$/AppData/Local/Huawei/Sdk/OpenHarmony/4.0.10.8/native/llvm" />
+        <option name="ndkVersion" value="11" />
+      </configuration>
+    </facet>
+  </component>
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$" />
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

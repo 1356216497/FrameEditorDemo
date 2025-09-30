@@ -1,0 +1,25 @@
+{
+  "name": "feature_media",
+  "version": "1.0.0",
+  "description": "帧享剪辑 - 媒体管理模块",
+  "main": "src/main/ets/index.ts",
+  "scripts": {
+    "build": "hvigor build"
+  },
+  "dependencies": {
+    "@ohos/napi": "^1.0.0",
+    "@ohos.multimedia.media": "^1.0.0",
+    "@ohos.multimedia.player": "^1.0.0"
+  },
+  "devDependencies": {
+    "@ohos/hvigor": "^4.0.0",
+    "@ohos/hvigor-ohos-plugin": "^4.0.0"
+  },
+  "harmonyos": {
+    "component": {
+      "name": "feature_media",
+      "type": "feature",
+      "deviceType": ["phone", "tablet"]
+    }
+  }
+}

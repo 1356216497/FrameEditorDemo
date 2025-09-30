@@ -1,0 +1,24 @@
+{
+  "name": "feature_editing",
+  "version": "1.0.0",
+  "description": "帧享剪辑 - 编辑功能模块",
+  "main": "index.ts",
+  "dependencies": {
+    "@ohos/napi": "^1.0.0"
+  },
+  "devDependencies": {
+    "@ohos/types": "^1.0.0"
+  },
+  "ohos": {
+    "component": {
+      "name": "feature_editing",
+      "type": "feature",
+      "abilities": [],
+      "reqCapabilities": [],
+      "deviceTypes": [
+        "phone",
+        "tablet"
+      ]
+    }
+  }
+}

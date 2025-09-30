@@ -1,0 +1,126 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "debug",
+        "type": "debug",
+        "material": {
+          "storePassword": "123456",
+          "keyPassword": "123456",
+          "certpath": "entry/src/main/resources/rawfile/cert.p12", // 修正路径
+          "keyAlias": "debug"
+        }
+      },
+      {
+        "name": "release",
+        "type": "release",
+        "material": {
+          "storePassword": "123456",
+          "keyPassword": "123456",
+          "certpath": "entry/src/main/resources/rawfile/cert.p12", // 修正路径
+          "keyAlias": "release"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "debug"
+      },
+      {
+        "name": "release",
+        "signingConfig": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "type": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "runtimeOS": "HarmonyOS",
+          "applyToProducts": ["default"]
+        },
+        {
+          "name": "release",
+          "runtimeOS": "HarmonyOS",
+          "applyToProducts": ["release"]
+        }
+      ]
+    },
+    {
+      "name": "app",
+      "type": "feature",
+      "srcPath": "./app",
+      "dependencies": [{"name": "native"}], // 添加依赖
+      "targets": [
+        {
+          "name": "default",
+          "runtimeOS": "HarmonyOS",
+          "applyToProducts": ["default"]
+        }
+      ]
+    },
+    {
+      "name": "feature_editing",
+      "type": "feature",
+      "srcPath": "./feature/editing",
+      "dependencies": [{"name": "native"}], // 添加依赖
+      "targets": [
+        {
+          "name": "default",
+          "runtimeOS": "HarmonyOS",
+          "applyToProducts": ["default"]
+        }
+      ]
+    },
+    {
+      "name": "feature_export",
+      "type": "feature",
+      "srcPath": "./feature/export",
+      "dependencies": [{"name": "native"}], // 添加依赖
+      "targets": [
+        {
+          "name": "default",
+          "runtimeOS": "HarmonyOS",
+          "applyToProducts": ["default"]
+        }
+      ]
+    },
+    {
+      "name": "feature_media",
+      "type": "feature",
+      "srcPath": "./feature/media",
+      "dependencies": [{"name": "native"}], // 添加依赖
+      "targets": [
+        {
+          "name": "default",
+          "runtimeOS": "HarmonyOS",
+          "applyToProducts": ["default"]
+        }
+      ]
+    },
+    {
+      "name": "native",
+      "type": "shared_library",
+      "srcPath": "./native",
+      "artifactType": "so", // 必须添加
+      "outputs": [
+        {
+          "name": "default",
+          "runtimeOS": "HarmonyOS",
+          "outputFilename": "libnative.so" // 明确输出文件名
+        }
+      ],
+      "targets": [
+        {
+          "name": "default",
+          "runtimeOS": "HarmonyOS"
+        }
+      ]
+    }
+  ]
+}

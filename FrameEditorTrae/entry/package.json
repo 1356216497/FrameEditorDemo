@@ -1,0 +1,17 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "应用入口模块",
+  "main": "App.ets",
+  "dependencies": {
+    "@ohos/router": "^1.0.0",
+    "@ohos/ability": "^1.0.0",
+    "@ohos/data": "^1.0.0",
+    "feature_editing": "file:../feature/editing",
+    "feature_media": "file:../feature/media",
+    "feature_export": "file:../feature/export"
+  },
+  "devDependencies": {
+    "@ohos/types": "^1.0.0"
+  }
+}

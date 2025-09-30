@@ -1,0 +1,25 @@
+{
+  "name": "feature_export",
+  "version": "1.0.0",
+  "description": "帧享剪辑 - 导出渲染模块",
+  "main": "src/main/ets/index.ts",
+  "scripts": {
+    "build": "hvigor build"
+  },
+  "dependencies": {
+    "@ohos/napi": "^1.0.0",
+    "@ohos.taskpool": "^1.0.0",
+    "@ohos.multimedia.media": "^1.0.0"
+  },
+  "devDependencies": {
+    "@ohos/hvigor": "^4.0.0",
+    "@ohos/hvigor-ohos-plugin": "^4.0.0"
+  },
+  "harmonyos": {
+    "component": {
+      "name": "feature_export",
+      "type": "feature",
+      "deviceType": ["phone", "tablet"]
+    }
+  }
+}
